@@ -1,0 +1,1 @@
+var r={mountCores:"可用载具核心",mountTotal:"载具核心总量",mountChoice:"全 S 载具自选碎片",horseShards:"末世战马碎片",armorShards:"灭世战甲碎片",stalkerShards:"幽焰逐影碎片"},e={relic:"神器核心",transmute:"神炼核心",e:"永恒核心",v:"破坏核心",c:"混沌核心",awakening:"觉醒核心",shards:"S 特工碎片",chips:"谐振芯片",energy:"矩阵能量",perPeriod:"每期可领能量",...r};export{r as a,e as b};

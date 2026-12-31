@@ -1,0 +1,1 @@
+import{b as o,e as r,f as i}from"./chunk-ZCP4E5J5.js";var p={title:"潮汐秘境",hint:"录入盘面，寻找下一颗宝石"},e=p,n=new Set,d=()=>e;function l(t){return n.add(t),()=>n.delete(t)}function u(t){e=t,n.forEach(c=>c())}function a(){return i("tide",`<span><b>${o(e.title)}</b><small>${o(e.hint)}</small></span>${r("chevron-right")}`,"","tide-note")}export{p as a,d as b,l as c,u as d,a as e};
