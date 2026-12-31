@@ -1,0 +1,1 @@
+var r=typeof document>"u"?null:document.getElementById("portable-data"),e=r?JSON.parse(r.textContent):null,o=n=>(e?"mobile-":"")+"sio-"+n,t;function a(){return t??=e?.worker?URL.createObjectURL(new Blob([e.worker],{type:"text/javascript"})):e?.workerPath??"/worker.js",new Worker(t)}export{e as a,o as b,a as c};
